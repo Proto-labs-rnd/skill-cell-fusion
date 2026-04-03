@@ -1,0 +1,2 @@
+# No runtime dependencies.
+# Tests can use the optional 'test' extras from pyproject.toml.
